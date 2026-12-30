@@ -1,21 +1,25 @@
 /**
  * @author      Andreas Knollmann
- * @copyright   2014-2024 Softwareentwicklung Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
  * @license     http://www.opensource.org/licenses/mit-license.php MIT
  */
 
+#retail-store-search .radius {
+    margin-bottom: 1rem;
+}
+
 #retail-store-search .buttons {
     display: flex;
+    flex-wrap: wrap;
+    gap: 0.625rem;
+    margin: 0.625rem 0;
 }
 
-#retail-store-search .buttons button {
-    margin: 10px 10px 10px 0;
-}
-
-.google-maps div [role="dialog"] h3, .store-list h3 {
+.google-maps [role="dialog"] h3,
+.store-list h3 {
+    font-size: 1.8rem;
     font-weight: 600;
     line-height: 1.1;
-    font-size: 1.8rem;
     margin-bottom: 1rem;
 }
 
@@ -23,10 +27,11 @@
     margin-top: 2rem;
 }
 
-.google-maps div [role="dialog"] .btn, .store-list .btn {
+.google-maps [role="dialog"] .btn,
+.store-list .btn {
     display: inline-block;
 }
 
-.google-maps div [role="dialog"] .info-window-link {
+.google-maps [role="dialog"] .info-window-link {
     margin-top: 1rem;
 }
