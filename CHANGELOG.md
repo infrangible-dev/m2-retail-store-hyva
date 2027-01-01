@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.1.0
+
+### Added
+
+- Shows the store that the customer chose ("My Store" of `infrangible/m2-retail-store` 2.1) in a line above the header.
+
+### Changed
+
+- Requires `infrangible/m2-retail-store` 2.1.
+
 ## 2.0.0
 
 ### Breaking changes
